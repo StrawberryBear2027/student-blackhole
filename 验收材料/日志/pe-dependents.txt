@@ -1,0 +1,24 @@
+Microsoft (R) COFF/PE Dumper Version 14.44.35230.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file D:\乱七八糟\cpp\提交材料\运行包\student_blackhole.exe
+
+File Type: EXECUTABLE IMAGE
+
+  Image has the following dependencies:
+
+    WINMM.dll
+    KERNEL32.dll
+    USER32.dll
+    GDI32.dll
+    SHELL32.dll
+
+  Summary
+
+       12000 .data
+        1000 .fptable
+       3E000 .rdata
+        7000 .reloc
+        1000 .rsrc
+       76000 .text

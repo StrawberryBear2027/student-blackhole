@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": { "major": 3, "minor": 21, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "win32",
+      "displayName": "VS 2022 Win32 (v143)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "Win32",
+      "toolset": "v143",
+      "binaryDir": "${sourceDir}/out/build/win32"
+    }
+  ],
+  "buildPresets": [
+    { "name": "win32-debug", "configurePreset": "win32", "configuration": "Debug" },
+    { "name": "win32-release", "configurePreset": "win32", "configuration": "Release" }
+  ]
+}

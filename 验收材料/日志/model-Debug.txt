@@ -1,0 +1,23 @@
+PASS M=0, b=5 straight escape
+PASS M=1, b=0 capture
+PASS one-step limit
+PASS b=+/-10 escape
+PASS b=+/-10 mirror directions
+PASS unit direction
+PASS brightness does not change trajectory
+  m=1 b=10 step=0.16 angle_rad=-0.54006691278 points=620 result=Escaped
+  m=1 b=10 step=0.08 angle_rad=-0.540072230465 points=1238 result=Escaped
+  m=1 b=10 step=0.04 angle_rad=-0.540075062777 points=2475 result=Escaped
+PASS 0.08 approaches 0.04 more closely than 0.16
+PASS segment crossing
+PASS segment miss
+PASS zero-length segment
+PASS zero capture radius
+PASS BH1 round trip, all seven fields
+PASS invalid file keeps old parameters
+PASS invalid file keeps old parameters
+PASS invalid file keeps old parameters
+PASS invalid file keeps old parameters
+PASS CSV export
+PASS CSV columns and first point
+PASS display tone mapping

@@ -1,0 +1,10 @@
+INFO: FILEIO: [240x144-wrong.png] File saved successfully
+INFO: FILEIO: [240x144-wrong.png] Image exported successfully
+INFO: FILEIO: [240x144-fixed.png] File saved successfully
+INFO: FILEIO: [240x144-fixed.png] Image exported successfully
+240x144 second row wrong=144 fixed=240 overwritten=13728 unwritten=13728
+INFO: FILEIO: [120x72-wrong.png] File saved successfully
+INFO: FILEIO: [120x72-wrong.png] Image exported successfully
+INFO: FILEIO: [120x72-fixed.png] File saved successfully
+INFO: FILEIO: [120x72-fixed.png] Image exported successfully
+120x72 second row wrong=72 fixed=120 overwritten=3408 unwritten=3408

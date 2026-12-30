@@ -1,0 +1,3 @@
+Microsoft Windows NT 10.0.26300.0
+13th Gen Intel(R) Core(TM) i7-13650HX
+VS Community 17.14.47, MSVC 19.44.35230, CMake 3.31.6-msvc6, SDK 10.0.26100.0, raylib 5.5

@@ -1,0 +1,7 @@
+/.vs/
+/student_blackhole/.vs/
+/student_blackhole/out/
+/student_blackhole/build/
+/运行包/trajectory.csv
+/运行包/blackhole.png
+*.vcxproj.user

@@ -1,0 +1,241 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- The C compiler identification is MSVC 19.44.35230.0
+-- The CXX compiler identification is MSVC 19.44.35230.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Deprecation Warning at vendor/raylib/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Performing Test COMPILER_HAS_THOSE_TOGGLES
+-- Performing Test COMPILER_HAS_THOSE_TOGGLES - Failed
+-- Testing if -Werror=pointer-arith can be used -- Failed
+-- Testing if -Werror=implicit-function-declaration can be used -- Failed
+-- Testing if -fno-strict-aliasing can be used -- Failed
+-- Using raylib's GLFW
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Including Win32 support
+-- Audio Backend: None (-DCUSTOMIZE_BUILD=ON -DSUPPORT_MODULE_RAUDIO=OFF)
+-- Building raylib static library
+-- SUPPORT_MODULE_RSHAPES=ON
+-- SUPPORT_MODULE_RTEXTURES=ON
+-- SUPPORT_MODULE_RTEXT=ON
+-- SUPPORT_MODULE_RMODELS=ON
+-- SUPPORT_CAMERA_SYSTEM=ON
+-- SUPPORT_GESTURES_SYSTEM=ON
+-- SUPPORT_RPRAND_GENERATOR=ON
+-- SUPPORT_MOUSE_GESTURES=ON
+-- SUPPORT_SSH_KEYBOARD_RPI=ON
+-- SUPPORT_WINMM_HIGHRES_TIMER=ON
+-- SUPPORT_PARTIALBUSY_WAIT_LOOP=ON
+-- SUPPORT_SCREEN_CAPTURE=ON
+-- SUPPORT_GIF_RECORDING=ON
+-- SUPPORT_COMPRESSION_API=ON
+-- SUPPORT_AUTOMATION_EVENTS=ON
+-- RL_SUPPORT_MESH_GPU_SKINNING=ON
+-- SUPPORT_QUADS_DRAW_MODE=ON
+-- SUPPORT_FILEFORMAT_PNG=ON
+-- SUPPORT_FILEFORMAT_GIF=ON
+-- SUPPORT_FILEFORMAT_QOI=ON
+-- SUPPORT_FILEFORMAT_DDS=ON
+-- SUPPORT_IMAGE_EXPORT=ON
+-- SUPPORT_IMAGE_GENERATION=ON
+-- SUPPORT_IMAGE_MANIPULATION=ON
+-- SUPPORT_DEFAULT_FONT=ON
+-- SUPPORT_FILEFORMAT_TTF=ON
+-- SUPPORT_FILEFORMAT_FNT=ON
+-- SUPPORT_TEXT_MANIPULATION=ON
+-- SUPPORT_FONT_ATLAS_WHITE_REC=ON
+-- SUPPORT_FILEFORMAT_OBJ=ON
+-- SUPPORT_FILEFORMAT_MTL=ON
+-- SUPPORT_FILEFORMAT_IQM=ON
+-- SUPPORT_FILEFORMAT_GLTF=ON
+-- SUPPORT_FILEFORMAT_VOX=ON
+-- SUPPORT_FILEFORMAT_M3D=ON
+-- SUPPORT_MESH_GENERATION=ON
+-- SUPPORT_FILEFORMAT_WAV=ON
+-- SUPPORT_FILEFORMAT_OGG=ON
+-- SUPPORT_FILEFORMAT_MP3=ON
+-- SUPPORT_FILEFORMAT_QOA=ON
+-- SUPPORT_FILEFORMAT_XM=ON
+-- SUPPORT_FILEFORMAT_MOD=ON
+-- SUPPORT_STANDARD_FILEIO=ON
+-- SUPPORT_TRACELOG=ON
+-- SUPPORT_CLIPBOARD_IMAGE=ON
+-- SUPPORT_FILEFORMAT_PNG=ON
+-- SUPPORT_MODULE_RTEXTURES=ON
+-- Generated config types: Debug;Release;MinSizeRel;RelWithDebInfo
+-- Compiling with the flags:
+--   PLATFORM=PLATFORM_DESKTOP
+--   GRAPHICS=GRAPHICS_API_OPENGL_33
+-- Configuring done (9.0s)
+-- Generating done (0.2s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    FETCHCONTENT_FULLY_DISCONNECTED
+    FETCHCONTENT_UPDATES_DISCONNECTED
+
+
+-- Build files have been written to: D:/乱七八糟/cpp/work-extension/final-package/build
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  1>Checking Build System
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  model.cpp
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/vendor/raylib/src/external/glfw/src/CMakeLists.txt
+  context.c
+  init.c
+  input.c
+  monitor.c
+  platform.c
+  blackhole_model.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Debug\blackhole_model.lib
+  vulkan.c
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  window.c
+  egl_context.c
+  model-tests.cpp
+  osmesa_context.c
+  null_init.c
+  null_monitor.c
+  null_window.c
+  null_joystick.c
+  win32_module.c
+  win32_time.c
+  model_tests.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Debug\model_tests.exe
+  win32_thread.c
+  win32_init.c
+  win32_joystick.c
+  win32_monitor.c
+  win32_window.c
+  正在生成代码...
+  正在编译...
+  wgl_context.c
+  正在生成代码...
+  glfw.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\vendor\raylib\raylib\external\glfw\src\glfw.dir\Debug\glfw.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/vendor/raylib/src/CMakeLists.txt
+  raudio.c
+  rcore.c
+  Warning: Enabling SUPPORT_CLIPBOARD_IMAGE requires SUPPORT_FILEFORMAT_BMP, specially on Windows
+  rmodels.c
+  rshapes.c
+  rtext.c
+  rtextures.c
+  utils.c
+  正在生成代码...
+  raylib.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\vendor\raylib\raylib\Debug\raylib.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  cinema.cpp
+  blackhole_render.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Debug\blackhole_render.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  main.cpp
+  student_blackhole.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Debug\student_blackhole.exe
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+Internal ctest changing into directory: D:/乱七八糟/cpp/work-extension/final-package/build
+Test project D:/乱七八糟/cpp/work-extension/final-package/build
+    Start 1: model_tests
+1/1 Test #1: model_tests ......................   Passed    4.42 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   4.45 sec
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  1>Checking Build System
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/vendor/raylib/src/external/glfw/src/CMakeLists.txt
+  context.c
+  model.cpp
+  init.c
+  input.c
+  monitor.c
+  platform.c
+  vulkan.c
+  window.c
+  egl_context.c
+  osmesa_context.c
+  blackhole_model.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Release\blackhole_model.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  null_init.c
+  model-tests.cpp
+  null_monitor.c
+  null_window.c
+  null_joystick.c
+  win32_module.c
+  win32_time.c
+  win32_thread.c
+  win32_init.c
+  model_tests.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Release\model_tests.exe
+  win32_joystick.c
+  win32_monitor.c
+  win32_window.c
+  正在生成代码...
+  正在编译...
+  wgl_context.c
+  正在生成代码...
+  glfw.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\vendor\raylib\raylib\external\glfw\src\glfw.dir\Release\glfw.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/vendor/raylib/src/CMakeLists.txt
+  raudio.c
+  rcore.c
+  Warning: Enabling SUPPORT_CLIPBOARD_IMAGE requires SUPPORT_FILEFORMAT_BMP, specially on Windows
+  rmodels.c
+  rshapes.c
+  rtext.c
+  rtextures.c
+  utils.c
+  正在生成代码...
+  raylib.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\vendor\raylib\raylib\Release\raylib.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  cinema.cpp
+  blackhole_render.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Release\blackhole_render.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  main.cpp
+  student_blackhole.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Release\student_blackhole.exe
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+Internal ctest changing into directory: D:/乱七八糟/cpp/work-extension/final-package/build
+Test project D:/乱七八糟/cpp/work-extension/final-package/build
+    Start 1: model_tests
+1/1 Test #1: model_tests ......................   Passed    1.35 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   1.37 sec
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  glfw.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\vendor\raylib\raylib\external\glfw\src\glfw.dir\Release\glfw.lib
+  blackhole_model.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Release\blackhole_model.lib
+  raylib.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\vendor\raylib\raylib\Release\raylib.lib
+  blackhole_render.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Release\blackhole_render.lib
+  Building Custom Rule D:/乱七八糟/cpp/work-extension/final-package/package/student_blackhole/CMakeLists.txt
+  index-demo.cpp
+  index_demo.vcxproj -> D:\乱七八糟\cpp\work-extension\final-package\build\Release\index_demo.exe
+INFO: FILEIO: [240x144-wrong.png] File saved successfully
+INFO: FILEIO: [240x144-wrong.png] Image exported successfully
+INFO: FILEIO: [240x144-fixed.png] File saved successfully
+INFO: FILEIO: [240x144-fixed.png] Image exported successfully
+240x144 second row wrong=144 fixed=240 overwritten=13728 unwritten=13728
+INFO: FILEIO: [120x72-wrong.png] File saved successfully
+INFO: FILEIO: [120x72-wrong.png] Image exported successfully
+INFO: FILEIO: [120x72-fixed.png] File saved successfully
+INFO: FILEIO: [120x72-fixed.png] Image exported successfully
+120x72 second row wrong=72 fixed=120 overwritten=3408 unwritten=3408
+Four index-demo evidence PNGs match the fresh Release reproductions byte-for-byte.

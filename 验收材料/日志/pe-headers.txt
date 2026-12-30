@@ -1,0 +1,4 @@
+             14C machine (x86)
+                   32 bit word machine
+            6.00 subsystem version
+               3 subsystem (Windows CUI)

@@ -1,0 +1,8 @@
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  glfw.vcxproj -> D:\乱七八糟\cpp\work-extension\build-win32\vendor\raylib\raylib\external\glfw\src\glfw.dir\Debug\glfw.lib
+  blackhole_model.vcxproj -> D:\乱七八糟\cpp\work-extension\build-win32\Debug\blackhole_model.lib
+  raylib.vcxproj -> D:\乱七八糟\cpp\work-extension\build-win32\vendor\raylib\raylib\Debug\raylib.lib
+  blackhole_render.vcxproj -> D:\乱七八糟\cpp\work-extension\build-win32\Debug\blackhole_render.lib
+  main.cpp
+  student_blackhole.vcxproj -> D:\乱七八糟\cpp\work-extension\build-win32\Debug\student_blackhole.exe

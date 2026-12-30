@@ -1,0 +1,8 @@
+Internal ctest changing into directory: D:/乱七八糟/cpp/work-extension/offline-win32
+Test project D:/乱七八糟/cpp/work-extension/offline-win32
+    Start 1: model_tests
+1/1 Test #1: model_tests ......................   Passed    1.25 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   1.32 sec

@@ -1,0 +1,53 @@
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  1>Checking Build System
+  Building Custom Rule D:/乱七八糟/cpp/提交材料/student_blackhole/CMakeLists.txt
+  Building Custom Rule D:/乱七八糟/cpp/提交材料/student_blackhole/vendor/raylib/src/external/glfw/src/CMakeLists.txt
+  context.c
+  model.cpp
+  init.c
+  input.c
+  monitor.c
+  platform.c
+  vulkan.c
+  window.c
+  egl_context.c
+  blackhole_model.vcxproj -> D:\乱七八糟\cpp\work-extension\offline-win32\Release\blackhole_model.lib
+  osmesa_context.c
+  Building Custom Rule D:/乱七八糟/cpp/提交材料/student_blackhole/CMakeLists.txt
+  null_init.c
+  model-tests.cpp
+  null_monitor.c
+  null_window.c
+  null_joystick.c
+  win32_module.c
+  win32_time.c
+  win32_thread.c
+  win32_init.c
+  model_tests.vcxproj -> D:\乱七八糟\cpp\work-extension\offline-win32\Release\model_tests.exe
+  win32_joystick.c
+  win32_monitor.c
+  win32_window.c
+  正在生成代码...
+  正在编译...
+  wgl_context.c
+  正在生成代码...
+  glfw.vcxproj -> D:\乱七八糟\cpp\work-extension\offline-win32\vendor\raylib\raylib\external\glfw\src\glfw.dir\Release\glfw.lib
+  Building Custom Rule D:/乱七八糟/cpp/提交材料/student_blackhole/vendor/raylib/src/CMakeLists.txt
+  raudio.c
+  rcore.c
+  Warning: Enabling SUPPORT_CLIPBOARD_IMAGE requires SUPPORT_FILEFORMAT_BMP, specially on Windows
+  rmodels.c
+  rshapes.c
+  rtext.c
+  rtextures.c
+  utils.c
+  正在生成代码...
+  raylib.vcxproj -> D:\乱七八糟\cpp\work-extension\offline-win32\vendor\raylib\raylib\Release\raylib.lib
+  Building Custom Rule D:/乱七八糟/cpp/提交材料/student_blackhole/CMakeLists.txt
+  cinema.cpp
+  blackhole_render.vcxproj -> D:\乱七八糟\cpp\work-extension\offline-win32\Release\blackhole_render.lib
+  Building Custom Rule D:/乱七八糟/cpp/提交材料/student_blackhole/CMakeLists.txt
+  main.cpp
+  student_blackhole.vcxproj -> D:\乱七八糟\cpp\work-extension\offline-win32\Release\student_blackhole.exe
+  Building Custom Rule D:/乱七八糟/cpp/提交材料/student_blackhole/CMakeLists.txt
